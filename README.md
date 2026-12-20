@@ -28,18 +28,6 @@ Arduino IDE, Proteus, Embedded C/C++
 - Voltage, current, power and energy are monitored in real time over Wi-Fi.
 - Manual meter reading is no longer needed.
 
-## Images
-Add your block diagram, circuit diagram and hardware photo in the `images` folder.
-
-## Repository Structure
-```
-smart-energy-meter-iot/
-├── code/
-├── images/
-├── docs/
-└── README.md
-```
-
 ## Future Scope
 - Cloud data logging and dashboard.
 - Automatic bill calculation with SMS or email alerts.
